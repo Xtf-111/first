@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>致我最爱的你 ❤️</title>
+  <meta name="description" content="这是一封只属于你的告白信">
+  <!-- 强制全屏（iOS/Android 适配） -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-docs-status-bar-style" content="black-translucent">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 背景：可选飘落爱心（此处省略，保持简洁） -->
+
+  <div class="container">
+    <h1>亲爱的，我想对你说……</h1>
+    <p class="message">从遇见你的那一刻起，我的世界就变得不一样了。</p>
+    <p class="message">你笑起来的样子，是我每天最想看到的风景。</p>
+    <p class="message">愿意做我的另一半吗？</p>
+
+    <div class="buttons">
+      <button id="yesBtn">愿意 ❤️</button>
+      <button id="noBtn">不愿意 😢</button>
+    </div>
+  </div>
+
+  <!-- 音频（静音预加载，用户交互后播放） -->
+  <audio autoplay>
+    <!-- 替换为你的音乐，或使用免费版权音乐 -->
+    <source src="love.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- 烟花容器 -->
+  <div id="confetti-canvas"></div>
+
+  <!-- 引入 confetti 库（烟花特效） -->
+  <!-- 使用国内加速 CDN -->
+<script src="https://fastly.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
